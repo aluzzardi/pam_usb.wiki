@@ -1,3 +1,6 @@
+Install
+=======
+
 pam_usb is included in most Linux distributions out there.
 
 If you happen to run Ubuntu or Debian, run:
