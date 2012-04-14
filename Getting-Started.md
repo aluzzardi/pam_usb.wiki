@@ -1,3 +1,6 @@
+Getting Started
+===============
+
 Setting up pam_usb requires the following, [[once pam_usb is installed|Install]]:
 
 1. Set up devices and users
