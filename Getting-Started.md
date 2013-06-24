@@ -71,7 +71,7 @@ Alter your /etc/pam.d/common-auth configuration to:
     auth    sufficient      pam_usb.so
     auth    required        pam_unix.so nullok_secure
 
-The `suffient` keyword means that if pam_usb allows the authentication, then no password will be asked.
+The `sufficient` keyword means that if pam_usb allows the authentication, then no password will be asked.
 If the authentication fails, then the default password-based authentication will be used as fallback.
 
 If you change it to `required`, it means that *both* the USB flash drive and the password will be required to grant
