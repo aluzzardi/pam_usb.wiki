@@ -99,6 +99,16 @@ To configure the commands, you have to edit pam_usb's configuration file
 For instance, you could automatically start your screensaver as soon as you
 remove the device, and deactivate it when you plug the device back.
 
+DBUS (FreeDesktop.org specification):
+
+```xml
+<user id="scox">
+  <device>MyDevice</device>
+  <agent event="lock">dbus-send --session --dest=org.freedesktop.ScreenSaver --type=method_call --print-reply /ScreenSaver org.freedesktop.ScreenSaver.Lock</agent>
+  <agent event="unlock">dbus-send --session --dest=org.freedesktop.ScreenSaver --type=method_call --print-reply /ScreenSaver org.freedesktop.ScreenSaver.SetActive boolean:false</agent>
+</user>
+```
+
 GNOME (gnome-screensaver):
 
 ```xml
