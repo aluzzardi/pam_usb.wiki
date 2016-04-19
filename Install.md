@@ -11,6 +11,9 @@ Gentoo (You may need to unmask `sys-auth/pam_usb` or use `--automask-write`):
 
     # emerge pam_usb
 
+Arch Linux(it's in the AUR as [pam_usb](https://aur.archlinux.org/packages/pam_usb/)  :
+
+    #yaourt -S pam_usb
 
 Compiling from source
 ---------------------
